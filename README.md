@@ -14,7 +14,7 @@
 
 ## About Me
 
-- Portfolio Architect @ Delta Air Lines
+- Portfolio Architect
 - 19+ years of experience designing enterprise-scale technology platforms
 - Focused on Enterprise AI, GenAI, AWS, Cloud Architecture, Distributed Systems, and Adobe Experience Cloud
 - Passionate about building scalable, secure, observable, and resilient systems
