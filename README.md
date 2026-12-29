@@ -17,6 +17,15 @@
 | [**RAGCemetery**](https://github.com/ivipinmishra/RAGCemetery) | RAG observability and remediation: find where retrieval fails, and fix it. |
 | [**Decision Models Showdown**](https://github.com/ivipinmishra/decision-models-showdown) | Decision models vs. plain code, as runnable demo apps. |
 
+## Open source contributions
+
+| Project | Contribution |
+|---|---|
+| [**microsoft/PyRIT**](https://github.com/microsoft/PyRIT/pull/5404) | Added the target, objective, outcome and converters to conversation exports in the GUI of Microsoft's AI red-teaming tool. |
+| [**opensearch-project/ml-commons**](https://github.com/opensearch-project/ml-commons/pull/5458) | Added integration tests for the get message traces API in OpenSearch's machine learning plugin. |
+
+[All merged pull requests](https://github.com/search?q=author%3Aivipinmishra+-user%3Aivipinmishra+is%3Apr+is%3Amerged&type=pullrequests) · [Currently in review](https://github.com/search?q=author%3Aivipinmishra+-user%3Aivipinmishra+is%3Apr+is%3Aopen&type=pullrequests)
+
 ## Publications
 
 - **Quantifying Retrieval Degradation in Dynamic HNSW Indexes: A Counterfactual Evaluation Framework** — FICN 2026 · [paper](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=7YW_gcIAAAAJ&citation_for_view=7YW_gcIAAAAJ:IjCSPb-OGe4C) · [code](https://github.com/ivipinmishra/index-mutation-debt)
