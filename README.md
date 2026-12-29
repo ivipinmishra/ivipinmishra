@@ -23,6 +23,7 @@
 |---|---|
 | [**microsoft/PyRIT**](https://github.com/microsoft/PyRIT/pull/5404) | Added the target, objective, outcome and converters to conversation exports in the GUI of Microsoft's AI red-teaming tool. |
 | [**opensearch-project/ml-commons**](https://github.com/opensearch-project/ml-commons/pull/5458) | Added integration tests for the get message traces API in OpenSearch's machine learning plugin. |
+| [**dexidp/dex**](https://github.com/dexidp/dex/pull/5366) | Made more SQL storage updates retry after serialization failures, and made the passkey (WebAuthn) counter check safe to retry, in this OpenID Connect identity provider. |
 
 [All merged pull requests](https://github.com/search?q=author%3Aivipinmishra+-user%3Aivipinmishra+is%3Apr+is%3Amerged&type=pullrequests) · [Currently in review](https://github.com/search?q=author%3Aivipinmishra+-user%3Aivipinmishra+is%3Apr+is%3Aopen&type=pullrequests)
 
