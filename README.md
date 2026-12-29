@@ -34,7 +34,7 @@
 - **Fail-Closed by Design: A Runtime Policy Enforcement Architecture for Enterprise Retrieval-Augmented Generation** — IEEE International Conference on Computer and Applications (IEEE-ICCA) (with S. Maheshwari)
 - **TELCO-ECRA: Reducing LLM Hallucinations in Telecom Support with Rule-Derived Programs** — 8th IEEE International Conference on Computer and Applications (IEEE-ICCA) (with S. Maheshwari)
 
-Peer reviewer: IEEE ISCAS, IEEE SoutheastCon, IEEE MLBD, WCAISR, and others.
+Peer reviewer: Pattern Recognition (Elsevier), IEEE BigData (MLBD Workshop), IEEE ISCAS, IEEE SoutheastCon, IEEE CCWC, IEEE ISORC, and others.
 
 ## What I work on
 
