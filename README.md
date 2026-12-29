@@ -25,6 +25,8 @@
 | [**opensearch-project/ml-commons**](https://github.com/opensearch-project/ml-commons/pull/5458) | Added integration tests for the get message traces API in OpenSearch's machine learning plugin. |
 | [**dexidp/dex**](https://github.com/dexidp/dex/pull/5366) | Made more SQL storage updates retry after serialization failures, and made the passkey (WebAuthn) counter check safe to retry, in this OpenID Connect identity provider. |
 
+**Also helped with:** [modelcontextprotocol/go-sdk](https://github.com/modelcontextprotocol/go-sdk/pull/1659): reproduced a keepalive bug, flagged a side effect in one of the proposed fixes, and tested the fix before it was merged.
+
 [All merged pull requests](https://github.com/search?q=author%3Aivipinmishra+-user%3Aivipinmishra+is%3Apr+is%3Amerged&type=pullrequests) · [Currently in review](https://github.com/search?q=author%3Aivipinmishra+-user%3Aivipinmishra+is%3Apr+is%3Aopen&type=pullrequests)
 
 ## Publications
