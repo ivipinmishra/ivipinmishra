@@ -28,17 +28,13 @@
 
 ## Publications
 
-- **Quantifying Retrieval Degradation in Dynamic HNSW Indexes: A Counterfactual Evaluation Framework** — FICN 2026 · [paper](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=7YW_gcIAAAAJ&citation_for_view=7YW_gcIAAAAJ:IjCSPb-OGe4C) · [code](https://github.com/ivipinmishra/index-mutation-debt)
-- **Lease-Based Authorization and Secure Delegation in Distributed Multi-Agent AI Systems** — 5th International Conference on Intelligent Computing and Next Generation Networks, 2026 · [paper](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=7YW_gcIAAAAJ&citation_for_view=7YW_gcIAAAAJ:zYLM7Y9cAGgC)
-- **Advanced Generative AI: A Multi-modal Approach Through Conversational Chatbot and Intelligent Question Answering for Enhanced Customer Experience and Assistance in Air Travel Domain** — ICMLSC 2025, pp. 344–361 (with V. Duvvuri, R. Chintalapati) · [paper](https://doi.org/10.1007/978-981-96-6400-9_26)
-- **Visual formatting of ITSM incident emails** — Springer CCIS *(accepted)* <!-- TODO: exact title + DOI link -->
-- **Explainable-ML framework for U.S. health profiling and vegetable recommendations** — Springer CCIS *(accepted, co-author)* <!-- TODO: exact title + DOI link -->
+- **Advanced Generative AI: A Multi-modal Approach Through Conversational Chatbot and Intelligent Question Answering for Enhanced Customer Experience and Assistance in Air Travel Domain** — Machine Learning and Soft Computing (ICMLSC), Springer CCIS vol. 2487, pp. 344–361 (with V. Duvvuri, R. Chintalapati) · [paper](https://doi.org/10.1007/978-981-96-6400-9_26)
+- **Lease-Based Authorization and Secure Delegation in Distributed Multi-Agent AI Systems** — 5th International Conference on Intelligent Computing and Next Generation Networks (ICNGN) · [paper](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=7YW_gcIAAAAJ&citation_for_view=7YW_gcIAAAAJ:zYLM7Y9cAGgC)
+- **Quantifying Retrieval Degradation in Dynamic HNSW Indexes: A Counterfactual Evaluation Framework** — International Conference on Future and Intelligent Communication and Networking (FICN) · [paper](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=7YW_gcIAAAAJ&citation_for_view=7YW_gcIAAAAJ:IjCSPb-OGe4C) · [code](https://github.com/ivipinmishra/index-mutation-debt)
+- **Fail-Closed by Design: A Runtime Policy Enforcement Architecture for Enterprise Retrieval-Augmented Generation** — IEEE International Conference on Computer and Applications (IEEE-ICCA) (with S. Maheshwari)
+- **TELCO-ECRA: Reducing LLM Hallucinations in Telecom Support with Rule-Derived Programs** — 8th IEEE International Conference on Computer and Applications (IEEE-ICCA) (with S. Maheshwari)
 
-<!-- Optional, once submitted/accepted:
-- **Fail-Closed Runtime Policy Enforcement for Enterprise RAG** — under review
--->
-
-Peer reviewer: IEEE ISCAS 2027, IEEE SoutheastCon 2027, IEEE MLBD 2026, WCAISR 2027, and others.
+Peer reviewer: IEEE ISCAS, IEEE SoutheastCon, IEEE MLBD, WCAISR, and others.
 
 ## What I work on
 
