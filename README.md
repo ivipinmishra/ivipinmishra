@@ -4,7 +4,7 @@
 
 19+ years designing enterprise platforms. These days: RAG systems, agentic workflows, vector-index behavior under change, and runtime policy enforcement for LLMs, on AWS (Bedrock), Adobe Experience Platform, and AEM.
 
-[Website](https://vipinmishra.org) · [LinkedIn](https://www.linkedin.com/in/mishravipin/) · [Google Scholar](https://scholar.google.com/citations?hl=en&user=7YW_gcIAAAAJ) · [ORCID](https://orcid.org/0009-0000-3996-2571) · [openscour.com](https://openscour.com)
+[Website](https://vipinmishra.org) · [LinkedIn](https://www.linkedin.com/in/mishravipin/) · [Google Scholar](https://scholar.google.com/citations?hl=en&user=7YW_gcIAAAAJ) · [ORCID](https://orcid.org/0009-0000-3996-2571) · [openscour.com](https://openscour.com) · [intelligentsearchplatform.com](https://www.intelligentsearchplatform.com/)
 
 ---
 
