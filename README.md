@@ -13,6 +13,7 @@
 | Project | What it is |
 |---|---|
 | [**OpenScour**](https://github.com/ivipinmishra/openscour) | Self-hosted web search API for LLMs and agents. Searches, reads pages, returns answer-ranked passages. HTTP API, Python client, MCP server. MIT. |
+| [**Intelligent Search Platform (ISP)**](https://www.intelligentsearchplatform.com/) | Self-hosted AI search and RAG chat for stores and content: hybrid keyword and semantic search, with connectors for Shopify, REST APIs, websites and Google Sheets. Co-owner. Apache 2.0. [Code](https://github.com/shekharmaheshwari/intelligent-search-platform) |
 | [**Index Mutation Debt**](https://github.com/ivipinmishra/index-mutation-debt) | Benchmark measuring how incrementally maintained HNSW indexes drift from clean rebuilds. Code behind my FICN 2026 paper. |
 | [**RAGCemetery**](https://github.com/ivipinmishra/RAGCemetery) | Prototype for RAG observability and remediation: find where retrieval fails, and fix it. |
 | [**Decision Models Showdown**](https://github.com/ivipinmishra/decision-models-showdown) | Decision models vs. plain code, as runnable demo apps. |
